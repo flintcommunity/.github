@@ -1,1 +1,1 @@
-# .github
+# Welcome to Flint Community
